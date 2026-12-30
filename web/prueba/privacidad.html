@@ -1,0 +1,106 @@
+<!doctype html>
+<!--
+  Mesón Asiste — Copyright 2026 31YC0ND3. Creado por 31YC0ND3.
+  Licencia Apache 2.0: ver los archivos LICENSE y NOTICE en la raíz del proyecto.
+-->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#A62022">
+  <meta name="robots" content="noindex">
+  <title>Privacidad — Mesón Asiste</title>
+  <link rel="icon" type="image/png" href="iconos/icono-192.png">
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+    main { max-width: 680px; line-height: 1.55; padding-bottom: 40px; }
+    ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+    a { color: var(--rojo); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacidad en Mesón Asiste</h1>
+    <p>Mesón Asiste es la aplicación con la que el personal del Colegio Mesón registra su asistencia. Aquí se explica qué datos usa, para qué y quién los ve. Vale para la versión web y la de Android.</p>
+    <p class="chico">Vigente desde enero de 2027.</p>
+
+    <section class="tarjeta">
+      <h2>Lo más importante</h2>
+      <ul>
+        <li>Tu ubicación se guarda solo cuando intentas marcar entrada o salida. La app no te sigue durante el día.</li>
+        <li>Tu huella y tu rostro nunca salen de tu teléfono.</li>
+        <li>No vendemos tus datos, no hay anuncios y no se usan para publicidad.</li>
+      </ul>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Qué datos se guardan</h2>
+      <ul>
+        <li><b>Tu cuenta de Google:</b> nombre, correo y foto de perfil, si tienes. Google los entrega cuando entras. La app no recibe tu contraseña ni puede ver tu Gmail, tu Drive o tus contactos.</li>
+        <li><b>Tu asistencia:</b> fecha y hora de entrada y salida, horas trabajadas, llegadas tarde, observaciones y actividades especiales.</li>
+        <li><b>Tu ubicación al marcar:</b> el punto que da el GPS y su margen de error. También se guarda si la marca es rechazada, por ejemplo, por estar lejos del colegio.</li>
+        <li><b>Tu teléfono:</b> un identificador y el tipo o modelo, para que nadie marque por ti desde otro equipo. Si el colegio usa la verificación por Wi-Fi, la app de Android también envía las redes Wi-Fi que detecta al marcar.</li>
+        <li><b>Permisos y vacaciones:</b> fechas, horas y el motivo que escribes. No pongas detalles médicos que no sean necesarios.</li>
+        <li><b>Registro de acciones:</b> qué se hizo en la app, quién y cuándo, para corregir errores y evitar abusos.</li>
+      </ul>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Lo que se queda en tu teléfono</h2>
+      <ul>
+        <li><b>Huella y rostro:</b> los comprueba tu teléfono. La app solo recibe si la comprobación fue correcta.</li>
+        <li><b>Cámara:</b> se usa únicamente para leer el código QR de la entrada. No se guardan fotos ni videos.</li>
+        <li><b>Búsqueda del GPS:</b> al abrir la pantalla de inicio, la app puede empezar a buscar tu ubicación para que marcar sea más rápido. Si no marcas, esa ubicación no se envía.</li>
+        <li><b>Copia para usarla sin internet:</b> tu sesión, tu historial reciente y las marcas o solicitudes que faltan por enviar.</li>
+      </ul>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Para qué se usan</h2>
+      <ul>
+        <li>Confirmar quién eres y que estás en el colegio al marcar.</li>
+        <li>Calcular horas, puntualidad y horas extra, y preparar los reportes de la dirección.</li>
+        <li>Revisar permisos, vacaciones y actividades especiales.</li>
+      </ul>
+      <p>Los datos que entrega Google se usan solo para que entres a la app y para identificar tus registros.</p>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Quién los ve</h2>
+      <ul>
+        <li><b>Tú:</b> tu asistencia, tus solicitudes y tu perfil.</li>
+        <li><b>Tus compañeros:</b> tu nombre en el ranking del mes, con tus horas, días, puntualidad y horas extra. También en los destacados de la semana. No ven tu correo, tu ubicación ni tus permisos.</li>
+        <li><b>La dirección y las personas autorizadas:</b> los registros que necesitan según su función.</li>
+        <li><b>Quien administra el sistema:</b> tiene acceso a los datos para darle mantenimiento.</li>
+      </ul>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Dónde se guardan</h2>
+      <p>En <b>Supabase</b>, en servidores de Estados Unidos, con una copia en <b>Google Sheets</b> que usa la administración. La web se publica con <b>GitHub Pages</b>. Estas empresas prestan el servicio técnico y pueden registrar datos de conexión, como la dirección IP. Consulta la privacidad de <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://policies.google.com/privacy?hl=es">Google</a> y <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+      <p>La información viaja cifrada y la base de datos no está abierta al público. Ningún sistema es infalible: si notas algo extraño en tu cuenta, avisa a la administración.</p>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Cuánto tiempo se guardan</h2>
+      <p>Cada registro se conserva <b>un año</b> desde su fecha. Después se elimina.</p>
+      <p>Si dejas de trabajar en el colegio, se cierra tu acceso y tus registros se conservan hasta cumplir ese año.</p>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Qué puedes pedir</h2>
+      <p>Tu asistencia y tus solicitudes las puedes ver en la app. A la administración le puedes pedir que corrija tu correo o que libere tu teléfono, si cambiaste de equipo.</p>
+      <p>Para eso, o si tienes dudas sobre tus datos, habla directamente con la administración del colegio.</p>
+      <p>También puedes quitarle a Mesón Asiste el acceso a tu cuenta en <a href="https://myaccount.google.com/connections">las conexiones de tu cuenta de Google</a>. Eso no borra la asistencia ya registrada.</p>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Si algo cambia</h2>
+      <p>Se actualizará esta página y la fecha desde la que vale. Si el cambio es importante, el colegio avisará al personal.</p>
+    </section>
+
+    <p class="centro"><a href="./">Volver a Mesón Asiste</a></p>
+    <p class="chico centro">Mesón Asiste · Creado por 31YC0ND3</p>
+  </main>
+</body>
+</html>
